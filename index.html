@@ -21,13 +21,23 @@
             width: min(800px, 95vw);
             height: auto;
         }
+
+        /* input { */
+        input[type="file"]::file-selector-button {
+            background: #b84f91;
+            color: white;
+            border: none;
+            padding: 9px 16px;
+            border-radius: 8px;
+            margin-right: 10px;
+        }
     </style>
 </head>
 <body>
     <h1>Auldio</h1>
-    <h2>Audio Visualiser</h2>
+    <h2>Audio Visualizer</h2>
     <input type="file" id="file" accept="audio/*">
-    <audio id="audio" controls></audio>
+    <audio id="audio" src="my_song.wav" controls></audio>
     <canvas id="canvas" width="800" height="300"></canvas>
 
     <script>
